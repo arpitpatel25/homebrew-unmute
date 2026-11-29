@@ -1,6 +1,6 @@
 cask "unmute" do
-  version "1.5.70"
-  sha256 "0f1063f196b5531381bd30e8493c8e2721d4d47da2c9baad3ee82a329317d6c0"
+  version "1.5.92"
+  sha256 "2bbc6c3cf6699b37bb797acd8e6e16bc7a0acf9e2cc79c57366254ba3d328303"
 
   url "https://github.com/arpitpatel25/unmute/releases/download/v#{version}/unmute-#{version}-arm64.dmg",
       verified: "github.com/arpitpatel25/unmute/"
